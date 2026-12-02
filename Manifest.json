@@ -1,0 +1,417 @@
+{
+  "Product": "Cuphead",
+  "Port": "crackers",
+  "Total": 1338031178,
+  "Pieces": [
+    {
+      "Path": "Data/Cuphead.part000",
+      "Size": 20971520,
+      "Sha256": "f0008c5f046eb4c7b22db6f479e957a2bcf22169248a42b92163864a8a811309",
+      "Tag": "p00"
+    },
+    {
+      "Path": "Data/Cuphead.part001",
+      "Size": 20971520,
+      "Sha256": "ec7936c396b16bb1ed93932991686d10b4a334b96c15c721134f9e63b20717f0",
+      "Tag": "p00"
+    },
+    {
+      "Path": "Data/Cuphead.part002",
+      "Size": 20971520,
+      "Sha256": "c18ea4b6ab4262cbebb40739ae939a3988d2b35be4d0414df4ac0738d4c925ea",
+      "Tag": "p01"
+    },
+    {
+      "Path": "Data/Cuphead.part003",
+      "Size": 20971520,
+      "Sha256": "5088792cf08f45c380ffbc8c1b5309d29cc8cab13fb2ea83ac18982c74260e6e",
+      "Tag": "p01"
+    },
+    {
+      "Path": "Data/Cuphead.part004",
+      "Size": 20971520,
+      "Sha256": "085a942fe29c5e2e7b19ad9321dc60d3106e124f38119a46ba28367d1af88d73",
+      "Tag": "p02"
+    },
+    {
+      "Path": "Data/Cuphead.part005",
+      "Size": 20971520,
+      "Sha256": "6ab258b4de3a92f37fb33ec32e11f4b269ca78504929f3e894a4cf7c0dd2d3a0",
+      "Tag": "p02"
+    },
+    {
+      "Path": "Data/Cuphead.part006",
+      "Size": 20971520,
+      "Sha256": "3bec48fbaa3fd90211a8eba96afe1e106774660729817e90a443245b3efe5f74",
+      "Tag": "p03"
+    },
+    {
+      "Path": "Data/Cuphead.part007",
+      "Size": 20971520,
+      "Sha256": "e509c3f0f5c38654cb4d24153aa20bf53a21f38d443c4c7e6b56263600a4c081",
+      "Tag": "p03"
+    },
+    {
+      "Path": "Data/Cuphead.part008",
+      "Size": 20971520,
+      "Sha256": "e106d2fd247bd0a74f161b64b241dac4750e0dc0392af44e3c03ea2e7923fba3",
+      "Tag": "p04"
+    },
+    {
+      "Path": "Data/Cuphead.part009",
+      "Size": 20971520,
+      "Sha256": "1069283a3085655df7e5cf1c4fcc87d670c76e484fff726db84be55a07b8e7d3",
+      "Tag": "p04"
+    },
+    {
+      "Path": "Data/Cuphead.part010",
+      "Size": 20971520,
+      "Sha256": "046fc800e36d133a7172de46a7a063fc2cd012d7189a93b8bed85ab49f492e02",
+      "Tag": "p05"
+    },
+    {
+      "Path": "Data/Cuphead.part011",
+      "Size": 20971520,
+      "Sha256": "e5bd034b2ef6113949d629b5b13d64222168573fbda120d43b221ef32119c792",
+      "Tag": "p05"
+    },
+    {
+      "Path": "Data/Cuphead.part012",
+      "Size": 20971520,
+      "Sha256": "e88b3eec8ca1b2e60ae64c9c88fa60536d2299e51b0c313f643a1746b3fdd038",
+      "Tag": "p06"
+    },
+    {
+      "Path": "Data/Cuphead.part013",
+      "Size": 20971520,
+      "Sha256": "ab7f55007da612861747e6292811d06f517bfbf2ea5ed45ed0577645a70b2286",
+      "Tag": "p06"
+    },
+    {
+      "Path": "Data/Cuphead.part014",
+      "Size": 20971520,
+      "Sha256": "f2820f0395e804cb7bc2dc685e35678e72adeb70eb7bf9a81f95ed43a9920471",
+      "Tag": "p07"
+    },
+    {
+      "Path": "Data/Cuphead.part015",
+      "Size": 20971520,
+      "Sha256": "32b160f0dc352fca088b187cb83ac0c6d46fdc78ef840c9362ab08a77e14fca5",
+      "Tag": "p07"
+    },
+    {
+      "Path": "Data/Cuphead.part016",
+      "Size": 20971520,
+      "Sha256": "233729db1f448321057545422e4220270e5ff128c8c66bcab72631cf3b5ef9a0",
+      "Tag": "p08"
+    },
+    {
+      "Path": "Data/Cuphead.part017",
+      "Size": 20971520,
+      "Sha256": "ca637686ae2964ff1d0cb48938ea2f306be07dd7640684d35429d48dbad1dd15",
+      "Tag": "p08"
+    },
+    {
+      "Path": "Data/Cuphead.part018",
+      "Size": 20971520,
+      "Sha256": "4824722ab8e9aa639d5939e4c512b24bfbafef1cd0f42cedfcc90235ecb4dbe5",
+      "Tag": "p09"
+    },
+    {
+      "Path": "Data/Cuphead.part019",
+      "Size": 20971520,
+      "Sha256": "3514e14371491df26d67e5791eab63de2701a9c16e7867b42f2faefdd2f332d5",
+      "Tag": "p09"
+    },
+    {
+      "Path": "Data/Cuphead.part020",
+      "Size": 20971520,
+      "Sha256": "5536e7eeee79b686792eabc214ac2f38dedc34f45a337856f29ca48ac3149ded",
+      "Tag": "p10"
+    },
+    {
+      "Path": "Data/Cuphead.part021",
+      "Size": 20971520,
+      "Sha256": "1a6a5ddd6b28488a052c7fdda739456ad6b4e10fb7eaa014aab554961f994d5b",
+      "Tag": "p10"
+    },
+    {
+      "Path": "Data/Cuphead.part022",
+      "Size": 20971520,
+      "Sha256": "ae6547c462289e2981f0eeaa9bae3e1a17ca093c9d51da2015a9f1c72ca4470d",
+      "Tag": "p11"
+    },
+    {
+      "Path": "Data/Cuphead.part023",
+      "Size": 20971520,
+      "Sha256": "449914aeb004a36344cf2f7528c7d15ea9b596e5bda0133693156cc7d3a6d0a7",
+      "Tag": "p11"
+    },
+    {
+      "Path": "Data/Cuphead.part024",
+      "Size": 20971520,
+      "Sha256": "0f4d47e9f030ad14f5d72dc4706d47f92a190607f51f431a1f7235ad2f10489e",
+      "Tag": "p12"
+    },
+    {
+      "Path": "Data/Cuphead.part025",
+      "Size": 20971520,
+      "Sha256": "84599a05d0451fb8ab373e6a9fe59945dc12ecccfff08fd4555fba64f4e5d9bc",
+      "Tag": "p12"
+    },
+    {
+      "Path": "Data/Cuphead.part026",
+      "Size": 20971520,
+      "Sha256": "9da9e1db967d230b626ead983027dea2c6e65a24e87baab8cfbc3a8331257d2b",
+      "Tag": "p13"
+    },
+    {
+      "Path": "Data/Cuphead.part027",
+      "Size": 20971520,
+      "Sha256": "7877c1413abd7ee2af8303e17f5eda9268ab7c1ab3995b9ca2a7be9b90619dee",
+      "Tag": "p13"
+    },
+    {
+      "Path": "Data/Cuphead.part028",
+      "Size": 20971520,
+      "Sha256": "d5fcb287acfd6a3c926887e0e7a323462adf19f935a1a7c5a5f8a41cf84f151b",
+      "Tag": "p14"
+    },
+    {
+      "Path": "Data/Cuphead.part029",
+      "Size": 20971520,
+      "Sha256": "5a7f733c0c51c25c106bd04c33a79b570da5854eb56074f260f774ef8c013853",
+      "Tag": "p14"
+    },
+    {
+      "Path": "Data/Cuphead.part030",
+      "Size": 20971520,
+      "Sha256": "03eb4cbe3e45cf50b7ee8b82b01f59f52912b5575ababd6eb9d618dfee94bc0b",
+      "Tag": "p15"
+    },
+    {
+      "Path": "Data/Cuphead.part031",
+      "Size": 20971520,
+      "Sha256": "c5c960a6f23bc772c871c8c9bbcc1b59b716bc40fbf69e29d374e39c8dc17d4f",
+      "Tag": "p15"
+    },
+    {
+      "Path": "Data/Cuphead.part032",
+      "Size": 20971520,
+      "Sha256": "d0e9f29df511e406c50eae2dcb0aa6ffa3ede29fc68510199047cad695cb81dc",
+      "Tag": "p16"
+    },
+    {
+      "Path": "Data/Cuphead.part033",
+      "Size": 20971520,
+      "Sha256": "18e4ec8a0820b49c761e15317c365f1c83c9c845f54568075a95cf1e23bbb66d",
+      "Tag": "p16"
+    },
+    {
+      "Path": "Data/Cuphead.part034",
+      "Size": 20971520,
+      "Sha256": "e15d1162987c1e1142a3effa7507b5474f5c872222d1e57e716da951ee9b270f",
+      "Tag": "p17"
+    },
+    {
+      "Path": "Data/Cuphead.part035",
+      "Size": 20971520,
+      "Sha256": "a1d3fc1096c0eb910d3af41d6766c1e73c9065254955b7e0c53f5d6a475ea9fc",
+      "Tag": "p17"
+    },
+    {
+      "Path": "Data/Cuphead.part036",
+      "Size": 20971520,
+      "Sha256": "6627252f3c02e0f400986324935f31f936ace1b06138b41644cf35f2008d84cb",
+      "Tag": "p18"
+    },
+    {
+      "Path": "Data/Cuphead.part037",
+      "Size": 20971520,
+      "Sha256": "7db5ec944a60f48928b940d304dc05fd4106a9d4d2eafec84257d084d068f2c3",
+      "Tag": "p18"
+    },
+    {
+      "Path": "Data/Cuphead.part038",
+      "Size": 20971520,
+      "Sha256": "a12b68bc866f8f4edadd2f84a4e1aad0155441a578c532d76f0bbffa2f8be46c",
+      "Tag": "p19"
+    },
+    {
+      "Path": "Data/Cuphead.part039",
+      "Size": 20971520,
+      "Sha256": "35cbd0e9432c0fd0c6a683370911f5829dd766edd53dcf3370a7d2bb7a024b00",
+      "Tag": "p19"
+    },
+    {
+      "Path": "Data/Cuphead.part040",
+      "Size": 20971520,
+      "Sha256": "b21b9c2ad9d31b56b0249147091739ae0e83f4c7bcec4a5f2a3ebe319c0b27f5",
+      "Tag": "p20"
+    },
+    {
+      "Path": "Data/Cuphead.part041",
+      "Size": 20971520,
+      "Sha256": "e442f25c55bd97684f065babe970895edd875bae5839fb2641ffa4a84eca22ef",
+      "Tag": "p20"
+    },
+    {
+      "Path": "Data/Cuphead.part042",
+      "Size": 20971520,
+      "Sha256": "0dd18321df01351146ffe3247f0a5feaaf8a518797822343479624a35f3aa8a0",
+      "Tag": "p21"
+    },
+    {
+      "Path": "Data/Cuphead.part043",
+      "Size": 20971520,
+      "Sha256": "a034938f870e3a6442bd3011bd66bf42936b622df7f8407a2bd82e32e903cc84",
+      "Tag": "p21"
+    },
+    {
+      "Path": "Data/Cuphead.part044",
+      "Size": 20971520,
+      "Sha256": "73f6b74afb493ec56b7ce6a0005c4a7862d98efb11af3d20b4fe381189c6b668",
+      "Tag": "p22"
+    },
+    {
+      "Path": "Data/Cuphead.part045",
+      "Size": 20971520,
+      "Sha256": "1cbf3b6254cbd785176bb15091520a2233e91383e12003eac42223a6204edf7e",
+      "Tag": "p22"
+    },
+    {
+      "Path": "Data/Cuphead.part046",
+      "Size": 20971520,
+      "Sha256": "994a739fb8b2014e276f41ec11339d5f1087419b03b43297dd5215f87350976d",
+      "Tag": "p23"
+    },
+    {
+      "Path": "Data/Cuphead.part047",
+      "Size": 20971520,
+      "Sha256": "f9225a6f55510bc90c0c0e0bb91266921df62b875f936e5880a129c1878e1520",
+      "Tag": "p23"
+    },
+    {
+      "Path": "Data/Cuphead.part048",
+      "Size": 20971520,
+      "Sha256": "7cf01b65b46af4bf30a4b696bd88cf8b8a6157af57416317b109e167b2a01f95",
+      "Tag": "p24"
+    },
+    {
+      "Path": "Data/Cuphead.part049",
+      "Size": 20971520,
+      "Sha256": "399bb33e7bbdd58aaa1274c25394e80b346e72c0e7444d9548ed5ede59b35b83",
+      "Tag": "p24"
+    },
+    {
+      "Path": "Data/Cuphead.part050",
+      "Size": 20971520,
+      "Sha256": "ac53e25f7a8d2506d019a6e3e1ab2d6d48d988a995b448cf01c74658231d0ed0",
+      "Tag": "p25"
+    },
+    {
+      "Path": "Data/Cuphead.part051",
+      "Size": 20971520,
+      "Sha256": "d86a45b39a84e681e97b6985f3b919bb69aa31f1731ac2fe7c6c1e5293e89169",
+      "Tag": "p25"
+    },
+    {
+      "Path": "Data/Cuphead.part052",
+      "Size": 20971520,
+      "Sha256": "0771bdf0125babbc3060c28ed6ea1f6a36bbb91f636cad1d3af115e60976ed7e",
+      "Tag": "p26"
+    },
+    {
+      "Path": "Data/Cuphead.part053",
+      "Size": 20971520,
+      "Sha256": "8ac86e6981cad0b3669ca8a43f7729c0012bc6342ff14a0b6a353e09964da99d",
+      "Tag": "p26"
+    },
+    {
+      "Path": "Data/Cuphead.part054",
+      "Size": 20971520,
+      "Sha256": "6ac7133048120c1576f825e472b4bf0c8247a17ce75545fb949d2a475c1ad61d",
+      "Tag": "p27"
+    },
+    {
+      "Path": "Data/Cuphead.part055",
+      "Size": 20971520,
+      "Sha256": "32490c852f23908fa276ac5579f3659b6f5e32afa81727497bc60ae58b6eba14",
+      "Tag": "p27"
+    },
+    {
+      "Path": "Data/Cuphead.part056",
+      "Size": 20971520,
+      "Sha256": "56723da6f852994f7817ca482a56b39d3e865faae1e5cf3eebf31e6a220eaf02",
+      "Tag": "p28"
+    },
+    {
+      "Path": "Data/Cuphead.part057",
+      "Size": 20971520,
+      "Sha256": "735e4dd594dad918ce777cdaf4b2b9c0465dc719d83f274db50ad72fecc61316",
+      "Tag": "p28"
+    },
+    {
+      "Path": "Data/Cuphead.part058",
+      "Size": 20971520,
+      "Sha256": "8064223a07ec34df4fe1c22c5f2a549041de211fc09cfb50d8df0a228be5a501",
+      "Tag": "p29"
+    },
+    {
+      "Path": "Data/Cuphead.part059",
+      "Size": 20971520,
+      "Sha256": "89b34fee7b7dfb023b89a7ccad680673ac2faf4f6ae1abf7747167252ae92e7c",
+      "Tag": "p29"
+    },
+    {
+      "Path": "Data/Cuphead.part060",
+      "Size": 20971520,
+      "Sha256": "90c20215d371352600fe7a788f52ecbb1b5796e778fdcc7e67d6ccedad074214",
+      "Tag": "p30"
+    },
+    {
+      "Path": "Data/Cuphead.part061",
+      "Size": 20971520,
+      "Sha256": "99b9e7723ab98c33c7b62320309cb3b8d3bfc63b1ce5beeeb79e12211e1370b5",
+      "Tag": "p30"
+    },
+    {
+      "Path": "Data/Cuphead.part062",
+      "Size": 20971520,
+      "Sha256": "87fc5a6b99908bf86111da1c5f571ec6614bd7a632986ea35f5a6c691a08539f",
+      "Tag": "p31"
+    },
+    {
+      "Path": "Data/Cuphead.part063",
+      "Size": 16825418,
+      "Sha256": "789889465da181fc18790283c95dba67827b8758fce799d3257c528b0de8e2ee",
+      "Tag": "p31"
+    }
+  ],
+  "Files": [
+    {
+      "Path": "Build/Cuphead.wasm",
+      "Size": 19483998,
+      "Sha256": "f103d00ffe0d7b36423216e63c05f0327baf0b6b343f7151b25303b34fb293cb",
+      "Tag": "files"
+    },
+    {
+      "Path": "Build/Cuphead.framework.js",
+      "Size": 425709,
+      "Sha256": "c437616f35ca3d88ad0e7f7a6ef0567bbea55df02de6e2a3f50eaa113db11ec2",
+      "Tag": "files"
+    },
+    {
+      "Path": "Build/Cuphead.loader.js",
+      "Size": 12609,
+      "Sha256": "dbdf1445882668e4d1a02fcca9724e2020849d1d99ec2e771b026b8f35944099",
+      "Tag": "files"
+    },
+    {
+      "Path": "StreamingAssets/UnityServicesProjectConfiguration.json",
+      "Size": 1092,
+      "Sha256": "db53b02c0d5358dc81b3197f795f3e840e88f399d8356a1c8f1b9f407b9607b4",
+      "Tag": "files"
+    }
+  ]
+}
